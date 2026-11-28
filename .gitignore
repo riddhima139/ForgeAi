@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime data & local databases
+data/
+storage/*.db
+storage/*.db-wal
+storage/*.db-shm
+*.db
+
+# Generated demo reports
+demos/**/report.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
