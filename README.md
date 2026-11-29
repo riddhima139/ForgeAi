@@ -33,7 +33,7 @@ Explore ForgeAI in action through the project walkthrough. See how the platform 
 
 <p align="center">
   <strong>▶ Watch the ForgeAI Project Demo (click on the image)</strong><br>
-  <!-- <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">Open the video walkthrough</a> -->
+  <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">Open the video walkthrough</a>
 </p>
 
 ---
