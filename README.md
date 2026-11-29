@@ -27,7 +27,6 @@ Explore ForgeAI in action through the project walkthrough. See how the platform 
 <p align="center">
   <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
     <img src="[assets/screenshots/home-dashboard.jpeg](https://github.com/user-attachments/assets/d247386a-ef01-4edc-9155-8d5f823335c1)"
-         alt="ForgeAI demo preview — click to watch the project walkthrough"
          width="850">
   </a>
 </p>
