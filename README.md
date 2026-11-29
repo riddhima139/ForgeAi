@@ -12,9 +12,19 @@
 
 ---
 
+## 🚀 Live Project
+
+<p align="center">
+  <a href="https://forgeai-182s.onrender.com/">
+    <strong>🌐 Open ForgeAI — Live Application</strong>
+  </a>
+</p>
+
 ## 🎬 Project Demo
 
 Explore ForgeAI in action through the project walkthrough. See how the platform turns a natural-language brief and knowledge documents into a specialized AI agent, then evaluates and improves it before you start chatting with it.
+
+**Try it live:** [Launch ForgeAI](https://forgeai-182s.onrender.com/)
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
@@ -34,6 +44,8 @@ Explore ForgeAI in action through the project walkthrough. See how the platform 
 </p>
 
 > **Note:** Make sure the Google Drive video is shared with **Anyone with the link – Viewer** permission so repository visitors can access it.
+
+---
 
 ## ✨ Overview
 
@@ -112,7 +124,8 @@ A user describes the agent they need, uploads reference documents, answers a sho
 The dashboard gives an overview of created agents and evaluation activity, with a quick path to start building a new agent.
 
 <p align="center">
-  <img width="1600" height="757" alt="dash" src="https://github.com/user-attachments/assets/063ba9b2-955c-4a39-a884-9bd915566eba" />
+  <img width="1600" height="757" alt="dash" src="https://github.com/user-attachments/assets/9f611e03-937d-4276-96c2-87d4887e434b" />
+
 </p>
 
 ### 2. Live Chat & Agent Inspector
@@ -120,7 +133,8 @@ The dashboard gives an overview of created agents and evaluation activity, with 
 Chat with a generated agent and inspect its configuration, evaluation grade, retrieval settings, and enabled tools alongside the conversation.
 
 <p align="center">
-  <img width="1600" height="757" alt="2" src="https://github.com/user-attachments/assets/0a5c1fcc-6ac5-43ef-b821-d80881042f94" />
+  <img width="1600" height="757" alt="2" src="https://github.com/user-attachments/assets/662991e8-63b7-4d17-b6f2-b48ec6367172" />
+
 </p>
 
 ### 3. Quality Report
@@ -128,7 +142,8 @@ Chat with a generated agent and inspect its configuration, evaluation grade, ret
 Review the final pass rate, correctness, grounding, refusal and hallucination metrics, category-level results, and evaluation breakdown.
 
 <p align="center">
-  <img width="1600" height="763" alt="3" src="https://github.com/user-attachments/assets/129548f7-04c7-4ed7-8438-90a97f0dbdee" />
+  <img width="1600" height="763" alt="3" src="https://github.com/user-attachments/assets/e1391e2e-8367-4026-8389-55e03003a33b" />
+
 </p>
 
 ## 🧪 Evaluation & Quality Scoring
@@ -404,10 +419,6 @@ Contributions, bug reports, and feature suggestions are welcome.
 3. Make your changes and add or update tests.
 4. Run the relevant test suite.
 5. Open a pull request describing the change.
-
-## 📄 License
-
-No license file was present in the supplied project folder. Add a `LICENSE` file and update this section before describing the repository as open source or selecting a license.
 
 ---
 
