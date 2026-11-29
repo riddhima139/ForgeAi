@@ -107,8 +107,7 @@ A user describes the agent they need, uploads reference documents, answers a sho
 The dashboard gives an overview of created agents and evaluation activity, with a quick path to start building a new agent.
 
 <p align="center">
-  <img src="<img width="1600" height="757" alt="dash" src="https://github.com/user-attachments/assets/cd66965b-6fe2-4784-a765-e649445173a2" />
-" alt="ForgeAI home dashboard" width="100%">
+  <img width="1600" height="757" alt="dash" src="https://github.com/user-attachments/assets/063ba9b2-955c-4a39-a884-9bd915566eba" />
 </p>
 
 ### 2. Live Chat & Agent Inspector
@@ -116,7 +115,7 @@ The dashboard gives an overview of created agents and evaluation activity, with 
 Chat with a generated agent and inspect its configuration, evaluation grade, retrieval settings, and enabled tools alongside the conversation.
 
 <p align="center">
-  <img src="assets/screenshots/live-chat.jpeg" alt="ForgeAI live chat and agent inspector" width="100%">
+  <img width="1600" height="757" alt="2" src="https://github.com/user-attachments/assets/0a5c1fcc-6ac5-43ef-b821-d80881042f94" />
 </p>
 
 ### 3. Quality Report
@@ -124,7 +123,7 @@ Chat with a generated agent and inspect its configuration, evaluation grade, ret
 Review the final pass rate, correctness, grounding, refusal and hallucination metrics, category-level results, and evaluation breakdown.
 
 <p align="center">
-  <img src="assets/screenshots/quality-report.jpeg" alt="ForgeAI quality report dashboard" width="100%">
+  <img width="1600" height="763" alt="3" src="https://github.com/user-attachments/assets/129548f7-04c7-4ed7-8438-90a97f0dbdee" />
 </p>
 
 ## 🧪 Evaluation & Quality Scoring
