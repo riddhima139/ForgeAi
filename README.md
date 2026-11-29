@@ -25,8 +25,8 @@
 Explore ForgeAI in action through the project walkthrough. See how the platform turns a natural-language brief and knowledge documents into a specialized AI agent, then evaluates and improves it before you start chatting with it.
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
-    <img width="200" alt="dash" src="https://github.com/user-attachments/assets/dd51203a-1281-46a8-af7f-bef271ad4034" />
+  <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing" target="_blank">
+    <img width="400" alt="dash" src="https://github.com/user-attachments/assets/dd51203a-1281-46a8-af7f-bef271ad4034" />
 
   </a>
 </p>
