@@ -107,7 +107,7 @@ A user describes the agent they need, uploads reference documents, answers a sho
 The dashboard gives an overview of created agents and evaluation activity, with a quick path to start building a new agent.
 
 <p align="center">
-  <img src="assets/screenshots/home-dashboard.jpeg" alt="ForgeAI home dashboard" width="100%">
+  <img src="C:\Users\Aayush Verma\OneDrive\Pictures\dash.jpeg" alt="ForgeAI home dashboard" width="100%">
 </p>
 
 ### 2. Live Chat & Agent Inspector
