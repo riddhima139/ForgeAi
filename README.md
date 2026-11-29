@@ -36,12 +36,6 @@ Explore ForgeAI in action through the project walkthrough. See how the platform 
   <!-- <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">Open the video walkthrough</a> -->
 </p>
 
-<p align="center">
-  <em>Click the preview image or the link above to watch the demonstration.</em>
-</p>
-
-> **Note:** Make sure the Google Drive video is shared with **Anyone with the link – Viewer** permission so repository visitors can access it.
-
 ---
 
 ## ✨ Overview
