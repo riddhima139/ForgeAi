@@ -15,7 +15,7 @@
 ## 🚀 Live Project
 
 <p align="center">
-  <a href="https://forgeai-182s.onrender.com/">
+  <a href="https://forgeai-182s.onrender.com/" target="_blank" rel="noopener noreferrer">
     <strong>🌐 Open ForgeAI — Live Application</strong>
   </a>
 </p>
@@ -24,11 +24,9 @@
 
 Explore ForgeAI in action through the project walkthrough. See how the platform turns a natural-language brief and knowledge documents into a specialized AI agent, then evaluates and improves it before you start chatting with it.
 
-**Try it live:** [Launch ForgeAI](https://forgeai-182s.onrender.com/)
-
 <p align="center">
   <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
-    <img src="assets/screenshots/home-dashboard.jpeg"
+    <img src="[assets/screenshots/home-dashboard.jpeg](https://github.com/user-attachments/assets/d247386a-ef01-4edc-9155-8d5f823335c1)"
          alt="ForgeAI demo preview — click to watch the project walkthrough"
          width="850">
   </a>
