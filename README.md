@@ -26,7 +26,7 @@ Explore ForgeAI in action through the project walkthrough. See how the platform 
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
-    <img width="1600" height="757" alt="dash" src="https://github.com/user-attachments/assets/dd51203a-1281-46a8-af7f-bef271ad4034" />
+    <img width="800" alt="dash" src="https://github.com/user-attachments/assets/dd51203a-1281-46a8-af7f-bef271ad4034" />
 
   </a>
 </p>
