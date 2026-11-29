@@ -14,21 +14,26 @@
 
 ## 🎬 Project Demo
 
-Watch the introductory walkthrough to see ForgeAI create, test, and refine a domain-specific AI agent.
+Explore ForgeAI in action through the project walkthrough. See how the platform turns a natural-language brief and knowledge documents into a specialized AI agent, then evaluates and improves it before you start chatting with it.
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">
-    <img src="assets/screenshots/home-dashboard.jpeg" alt="Click to watch the ForgeAI project walkthrough" width="850">
+    <img src="assets/screenshots/home-dashboard.jpeg"
+         alt="ForgeAI demo preview — click to watch the project walkthrough"
+         width="850">
   </a>
-  <br>
-  <em>▶ Click the preview image to watch the introductory video.</em>
 </p>
 
-**[Watch the ForgeAI introduction on Google Drive](https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing)**
+<p align="center">
+  <strong>▶ Watch the ForgeAI Project Demo</strong><br>
+  <a href="https://drive.google.com/file/d/1TzTI5Zb9fyv6c3XdNFBjzqOER5Fh_pwX/view?usp=sharing">Open the video walkthrough</a>
+</p>
 
-> Make sure the Google Drive video is shared with the intended audience (for example, “Anyone with the link”) so repository visitors can access it.
+<p align="center">
+  <em>Click the preview image or the link above to watch the demonstration.</em>
+</p>
 
----
+> **Note:** Make sure the Google Drive video is shared with **Anyone with the link – Viewer** permission so repository visitors can access it.
 
 ## ✨ Overview
 
